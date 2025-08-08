@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac05501a337644a2b63a69625562839e, type: 3}
+  m_Name: Barrett
+  m_EditorClassIdentifier: 
+  name: Barrett
+  damage: 200
+  maxAmmo: 6
+  rpm: 50
+  maxDistance: 1000
+  currentAmmo: 6
+  reloadTime: 4
